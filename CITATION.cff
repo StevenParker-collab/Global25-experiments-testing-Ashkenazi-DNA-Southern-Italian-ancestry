@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the original Global25 data sources."
+title: "Ashkenazi DNA: Southern Italy or Northern Europe? Global25 Reproduction Repository"
+type: dataset
+authors:
+  - name: "Ashkenazi Research"
+version: 1.2.0
+date-released: 2026-07-14
+url: "https://ashkenaziresearch.org/"
+repository-code: "https://github.com/REPLACE_WITH_USERNAME/ashkenazi-southern-italy-g25-reproduction"
+keywords:
+  - Ashkenazi Jews
+  - Italki Jews
+  - Southern Italy
+  - Global25
+  - population genetics

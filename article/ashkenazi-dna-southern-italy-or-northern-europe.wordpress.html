@@ -1,0 +1,916 @@
+<!-- wp:html -->
+<style>
+.ajr-article {
+	width: 100%;
+	max-width: 100%;
+	min-width: 0;
+	overflow: visible;
+}
+
+.ajr-article,
+.ajr-article * {
+	box-sizing: border-box;
+}
+
+.ajr-article > * {
+	max-width: 100%;
+	min-width: 0;
+}
+
+.wp-block-image.ajr-image-contain {
+	width: 100%;
+	max-width: 100%;
+	margin: 1.75rem auto;
+	text-align: center;
+}
+
+.wp-block-image.ajr-image-contain img {
+	display: block !important;
+	width: auto !important;
+	max-width: 100% !important;
+	height: auto !important;
+	max-height: none !important;
+	aspect-ratio: auto !important;
+	object-fit: contain !important;
+	object-position: center center !important;
+	margin: 0 auto !important;
+}
+
+.wp-block-image.ajr-pca-image img {
+	width: auto !important;
+	max-width: 100% !important;
+	height: auto !important;
+	object-fit: contain !important;
+}
+
+.ajr-article figcaption {
+	margin-top: 0.65rem;
+	font-size: 0.92rem;
+	line-height: 1.5;
+	text-align: left;
+	overflow-wrap: break-word;
+	word-break: normal;
+}
+
+.ajr-article blockquote {
+	max-width: 100%;
+	margin: 1.5rem 0;
+	padding: 1rem 1.25rem;
+	border-left: 4px solid #777;
+	overflow-wrap: break-word;
+	word-break: normal;
+}
+
+.ajr-article a {
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+
+.ajr-article .ajr-table-scroll {
+	display: block !important;
+	width: 100% !important;
+	max-width: 100% !important;
+	min-width: 0 !important;
+	overflow-x: auto !important;
+	overflow-y: hidden;
+	-webkit-overflow-scrolling: touch;
+	margin: 1.5rem 0;
+	padding: 0;
+}
+
+.ajr-article .ajr-table-scroll table {
+	width: 100% !important;
+	max-width: 100% !important;
+	min-width: 0 !important;
+	border-collapse: collapse;
+	border-spacing: 0;
+	table-layout: fixed !important;
+	font-size: 0.92rem;
+	line-height: 1.45;
+}
+
+.ajr-article .ajr-table-scroll th,
+.ajr-article .ajr-table-scroll td {
+	min-width: 0 !important;
+	border: 1px solid #d5dbe4;
+	padding: 0.65rem 0.7rem;
+	text-align: left;
+	vertical-align: top;
+	white-space: normal !important;
+	overflow: visible !important;
+	text-overflow: clip !important;
+	overflow-wrap: break-word;
+	word-break: normal;
+	hyphens: none;
+}
+
+.ajr-article .ajr-table-scroll th {
+	font-weight: 600;
+}
+
+.ajr-article .ajr-source-table table {
+	width: 100% !important;
+	min-width: 0 !important;
+	table-layout: fixed !important;
+}
+
+.ajr-article .ajr-source-table th:first-child,
+.ajr-article .ajr-source-table td:first-child {
+	width: 16%;
+	white-space: normal !important;
+}
+
+.ajr-article .ajr-source-table th:nth-child(2),
+.ajr-article .ajr-source-table td:nth-child(2) {
+	width: 45%;
+	overflow-wrap: anywhere !important;
+	word-break: break-word !important;
+}
+
+.ajr-article .ajr-source-table th:nth-child(3),
+.ajr-article .ajr-source-table td:nth-child(3) {
+	width: 39%;
+}
+
+.ajr-article .ajr-results-table th:first-child,
+.ajr-article .ajr-results-table td:first-child {
+	width: 28%;
+}
+
+.ajr-article .ajr-results-table th:not(:first-child),
+.ajr-article .ajr-results-table td:not(:first-child) {
+	width: auto;
+}
+
+.ajr-math-box {
+	width: 100%;
+	max-width: 100%;
+	min-width: 0;
+	margin: 1.5rem 0;
+	padding: 1rem 1.2rem;
+	border: 1px solid #d5dbe4;
+	box-sizing: border-box;
+}
+
+.ajr-math-box p {
+	margin: 0.45rem 0;
+	font-variant-numeric: tabular-nums;
+}
+
+.ajr-math-line {
+	white-space: normal;
+	overflow-wrap: anywhere;
+	word-break: break-word;
+}
+
+.ajr-note {
+	width: 100%;
+	max-width: 100%;
+	min-width: 0;
+	margin: 1.25rem 0;
+	padding: 0.9rem 1.1rem;
+	border-left: 4px solid #777;
+	overflow-wrap: break-word;
+	word-break: normal;
+}
+
+.ajr-number-table td:nth-child(n+2),
+.ajr-number-table th:nth-child(n+2) {
+	font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 760px) {
+	.ajr-article .ajr-table-scroll table {
+		width: 100% !important;
+		min-width: 0 !important;
+		font-size: 0.82rem;
+		line-height: 1.35;
+	}
+
+	.ajr-article .ajr-table-scroll th,
+	.ajr-article .ajr-table-scroll td {
+		padding: 0.48rem;
+	}
+
+	.ajr-article .ajr-source-table th:first-child,
+	.ajr-article .ajr-source-table td:first-child {
+		width: 20%;
+	}
+
+	.ajr-article .ajr-source-table th:nth-child(2),
+	.ajr-article .ajr-source-table td:nth-child(2) {
+		width: 43%;
+	}
+
+	.ajr-article .ajr-source-table th:nth-child(3),
+	.ajr-article .ajr-source-table td:nth-child(3) {
+		width: 37%;
+	}
+}
+
+@media (max-width: 480px) {
+	.ajr-article .ajr-table-scroll table {
+		font-size: 0.76rem;
+	}
+
+	.ajr-article .ajr-table-scroll th,
+	.ajr-article .ajr-table-scroll td {
+		padding: 0.4rem 0.35rem;
+	}
+
+	.ajr-article .ajr-results-table th:first-child,
+	.ajr-article .ajr-results-table td:first-child {
+		width: 32%;
+	}
+
+	.ajr-article .ajr-source-table th:first-child,
+	.ajr-article .ajr-source-table td:first-child {
+		width: 26%;
+	}
+
+	.ajr-article .ajr-source-table th:nth-child(2),
+	.ajr-article .ajr-source-table td:nth-child(2) {
+		width: 39%;
+	}
+
+	.ajr-article .ajr-source-table th:nth-child(3),
+	.ajr-article .ajr-source-table td:nth-child(3) {
+		width: 35%;
+	}
+}
+</style>
+<!-- /wp:html -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain"><img src="https://ashkenaziresearch.org/wp-content/uploads/2026/07/Screenshot-2026-07-13-at-10-43-49-exec-4fbb1a3e-f8d6-4e37-baab-78a520fa8f82.png-PNG-Image-1672-×-941-pixels-—-Scaled-67-1024x576.png" alt="Featured illustration showing r/JewishDNA allowing Reddit slop while karma gates and content filters block an evidence-based Ashkenazi DNA rebuttal."/><figcaption class="wp-element-caption">Reddit slop passes through while karma requirements and automated filters obstruct an evidence-based rebuttal on r/JewishDNA.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:group {"className":"ajr-article","layout":{"type":"default"}} -->
+<div class="wp-block-group ajr-article"><!-- wp:heading -->
+<h2 class="wp-block-heading">Did Northern European Ancestry Create the Southern Italian Signal?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Ashkenazi DNA repeatedly resolves toward Italian Jews, Southern Italians, Sicilians, Maltese, and Greek populations when those references are allowed to compete directly against Northern and Eastern Europeans. These populations belong to the Greco-Roman Southern European and central Mediterranean comparison space relevant to this article. The question is not whether Ashkenazi Jews possess later Northern or Eastern European ancestry. They do. The question is whether that later ancestry created an artificial Southern Italian signal, as asserted in a Reddit post, or whether it represents a secondary displacement from an older Italki and central Mediterranean position.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>That causal claim requires more than highlighting one Natufian column. I therefore ran seven numbered Global25 experiments: a controlled prehistoric-component comparison, a full modern competition, matched omission tests, a Northern Italian proxy diagnostic, a reciprocal Italian Jewish model, and a final regional Ashkenazi test. The expanded first experiment uses every available individual from the same Calabrian, eastern Sicilian, and western Sicilian labels displayed by the Reddit poster, then adds complete Campanian, Maltese, Cretan, and Dodecanese comparison sets. No individual was selected because its Natufian value was convenient.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The Reddit Claim and the Two Screenshots Behind It</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>As documented in my earlier article, <a href="https://ashkenaziresearch.org/2026/07/12/ashkenazi-jews-southern-italians-reddit/">Ashkenazi Jews, Southern Italians, and Reddit Slop</a>, a post on <a href="https://www.reddit.com/r/JewishDNA/comments/1u25bn5/neolithic_model_of_italkim_jews_and_how_this_does/">r/JewishDNA</a> claimed that Italki Jews possess significantly more Natufian ancestry than Southern Italians and that Ashkenazi Jews resemble Southern Italians only because later Northern European ancestry lowered an originally higher Natufian proportion. This article goes beyond the earlier rebuttal by preserving the two screenshots, identifying what they did and did not test, and then running seven reproducible experiments that directly test the proposed causal explanation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>In the recent non-peer-reviewed study published <a href="https://www.authorea.com/doi/10.22541/au.176851539.93694915">here</a>, the Italki Jews were cited as part of the argument against Levantine ancestry among Ashkenazi Jews. In this model, I show that the Natufian ancestry in the Italkim Jews is significantly higher than the average for southern Italy. This not only demonstrates a divergence regarding the proportions of Levantine ancestry, but also shows that Ashkenazim have a similar amount of Natufian ancestry to southern Italians because of their northern European ancestry, and not a “common origin.”</p>
+<!-- /wp:paragraph --></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The Post Misstates the Preprint It Claims to Refute</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The sentence claiming that my preprint argues “against Levantine ancestry among Ashkenazi Jews” is false. My <a href="https://www.preprints.org/manuscript/202601.2134">preprint</a> argues that Southern Italian and central Mediterranean ancestry is predominant and that reference choice can inflate or misallocate additional components. It does not claim that the additional components are zero.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The contradiction is visible in the author-generated qpAdm table. Its feasible Southern Italian model assigns 69.97% to Italian_South.HO, 22.06% to Lebanese.HO, and 7.97% to Russian.DG, with p = 0.1445. A paper reporting a 22.06% Lebanese proxy cannot honestly be summarized as an argument that Ashkenazi Jews possess no Levantine-related ancestry.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:quote -->
+<blockquote class="wp-block-quote"><!-- wp:paragraph -->
+<p>“Southern Italian and closely related central Mediterranean ancestry repeatedly accounts for roughly two-thirds of Ashkenazi autosomal ancestry.”</p>
+<!-- /wp:paragraph --><cite><a href="https://www.preprints.org/manuscript/202601.2134">Part V, “Convergent Autosomal Modeling Across Independent Analytical Frameworks”</a></cite></blockquote>
+<!-- /wp:quote -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table ajr-number-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table ajr-number-table"><table><thead><tr><th>Analysis</th><th>Predominant Southern European result</th><th>Additional modeled components</th></tr></thead><tbody><tr><td>Author qpAdm model in the preprint</td><td>69.97% Italian_South.HO</td><td>22.06% Lebanese.HO; 7.97% Russian.DG</td></tr><tr><td><a href="https://www.nature.com/articles/s41467-025-59936-3">Lerga-Jaso et al. (2025)</a></td><td>approximately 68% Italian</td><td>16.6% Levantine; 7.2% Iraqi-Iranian-Caucasian-Turkish; 2.4% Greek-Balkan; 1.7% Eastern European</td></tr><tr><td><a href="https://www.cell.com/cell/fulltext/S0092-8674%2822%2901378-2">Waldman et al. (2022)</a></td><td>approximately 65% Southern Italian</td><td>approximately 19% Lebanese; 16% Eastern European</td></tr><tr><td><a href="https://www.cell.com/current-biology/fulltext/S0960-98222201355-0">Brace et al. (2022)</a></td><td>approximately 67% Sicilian in the tested Chapelfield model</td><td>approximately 33% Turkish Jewish; no French or Polish coefficient in that model</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>These figures are not interchangeable measurements. The studies use different data, methods, and proxy populations, so their labels partition ancestry differently. They are cited here for the proposition they actually support: my preprint neither denies a Levantine-related contribution nor conceals later Eastern European ancestry. It argues that neither additional contribution overturns the predominant Southern Italian and central Mediterranean result.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The Reddit post therefore begins with a straw man. It replaces “predominantly Southern Italian and central Mediterranean, with additional ancestry” with “no Levantine ancestry,” then presents a Natufian coefficient as though it refuted the position I actually published.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The entire conclusion was built around one observation: the Italian Jewish rows in the first screenshot appeared to receive a higher Natufian coefficient than the Southern Italian rows in the second. That numerical difference was then converted into three much larger claims: that the difference was statistically significant, that it disproved a common Southern Italian-related origin, and that Northern European ancestry caused the Ashkenazi result. None of those three propositions was actually tested by the screenshots.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The most basic logical error was the treatment of one selected Southern Italian average as a hard ancestry boundary. In the expanded controlled run, Campanian, Calabrian, and Sicilian individuals span 2.4% to 12.2% Natufian, a 9.8-point internal Southern Italian range. Italki Jews stand at 16.2%, only 4.0 points above that Southern Italian high end, while a Maltese individual reaches 16.4%. The article therefore tests the complete distribution before moving to the population-level experiments.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain"><img src="https://preview.redd.it/neolithic-model-of-italkim-jews-and-how-this-does-not-v0-gfck8f662h6h1.jpg?width=883&amp;format=pjpg&amp;auto=webp&amp;s=cd1ae4d650a2dc4b20340579a4b3a04826ef0b8f" alt="Reddit Global25 model of Italian Jewish samples using broad prehistoric labels without exact reproducible source coordinates"/><figcaption class="wp-element-caption">The first Reddit screenshot models Italian Jewish samples with broad labels including ANF, CHG, EHG, Iran_N, Natufian, and Iberomaurusian. It does not provide the exact Global25 coordinate strings, input file, target definitions, or complete reproducibility package needed to determine precisely which ancient samples or averages produced the coefficients.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain"><img src="https://preview.redd.it/neolithic-model-of-italkim-jews-and-how-this-does-not-v0-k84x3uba3h6h1.jpg?width=1079&amp;format=pjpg&amp;auto=webp&amp;s=29c0718def5dc3085e2e498ed410445dc78bb327" alt="Reddit Global25 model of Sicilian and Calabrian samples using a different prehistoric source panel that includes WHG"/><figcaption class="wp-element-caption">The second Reddit screenshot models Sicilian and Calabrian samples with a different source panel. WHG appears only here and receives nonzero mass in multiple Southern Italian rows, creating a seventh outlet that was unavailable to the Italian Jewish targets. Because the source geometry changed between the two runs, the Natufian percentages are not a controlled like-for-like comparison.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Why the Original Screenshots Were Not a Reproducible Test</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The first problem is that Ashkenazi Jews were absent. The post announced an explanation for why Ashkenazi Jews resemble Southern Italians, yet neither screenshot included an Ashkenazi target, a pooled Ashkenazi average, or a regional Ashkenazi population. A causal explanation about Ashkenazi ancestry cannot emerge from a calculator run in which Ashkenazi Jews were never modeled.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The second problem is that no historical Northern or Eastern European population was included. EHG and WHG are deep prehistoric hunter-gatherer proxies. They are not medieval Germans, Poles, Slavs, Scandinavians, or any other historical population capable of testing the proposed mechanism. Renaming an EHG coefficient as Northern European ancestry does not turn a prehistoric source into a medieval admixture event.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The third problem is the mismatched source panel. The Italian Jewish screenshot uses six displayed components, while the Southern Italian screenshot adds WHG. Global25 mixture coefficients are conditional on the sources allowed to compete. Adding or removing a correlated source can redistribute ANF, CHG, EHG, Iran_N, Natufian, WHG, and the remaining coefficients even when the target does not change. The two outputs therefore cannot be treated as though they were generated by one fixed measuring instrument.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">WHG Was Added Only to the Southern Italian Side</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>This is not a cosmetic difference between two screenshots. It changes the mathematical problem. The Italian Jewish targets were forced to distribute 100% of their fitted ancestry across six displayed sources. The Southern Italian targets were allowed to distribute the same 100% across seven sources because WHG was added only to their panel.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ajr-math-box">
+<p class="ajr-math-line">Italian Jewish run: ANF + CHG + EHG + Iran_N + Natufian + Iberomaurusian = 100%</p>
+<p class="ajr-math-line">Southern Italian run: ANF + CHG + EHG + WHG + Iran_N + Natufian + Iberomaurusian = 100%</p>
+<p class="ajr-math-line">Therefore, for a Southern Italian row receiving W% WHG, the six sources shared with the Italian Jewish panel sum to only 100 − W%.</p>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>The Southern Italian screenshot visibly assigns nonzero WHG to multiple Calabrian and Sicilian rows, in some cases consuming several percentage points. Every point assigned to that seventh source is a point that cannot simultaneously remain in the six-source allocation used for the Italian Jewish screenshot. WHG therefore acts as an additional outlet for Southern Italian variance that was not available to the Italian Jewish targets.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>It would be too simplistic to claim that every WHG point was taken directly from Natufian on a one-for-one basis. Removing WHG causes the optimizer to solve the entire mixture again, so the redistributed amount can move among ANF, EHG, CHG, Iran_N, Natufian, and Iberomaurusian. That is precisely why the Reddit comparison fails: the screenshots do not reveal what the Southern Italian Natufian values would have been under the Italian Jewish six-source panel.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table"><table><thead><tr><th>Feature</th><th>Italian Jewish screenshot</th><th>Southern Italian screenshot</th><th>Consequence</th></tr></thead><tbody><tr><td>Displayed source count</td><td>6</td><td>7</td><td>The targets are optimized in different source spaces.</td></tr><tr><td>WHG available</td><td>No</td><td>Yes</td><td>Only Southern Italians receive a separate WHG outlet.</td></tr><tr><td>Common six-source total</td><td>100%</td><td>100% minus the WHG coefficient</td><td>The displayed Natufian percentages do not have an identical allocation basis.</td></tr><tr><td>Valid direct comparison</td><td colspan="2">Only after every target is rerun with the same exact source coordinates and settings</td><td>The two original screenshots are not a controlled experiment.</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">The Selected Comparison Frame Was Then Mistaken for Southern Italy as a Whole</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The Southern Italian screenshot contains eight Calabrian individuals, three eastern Sicilians, and three western Sicilians. Those are the complete available rows under those three labels, so the defensible criticism is not that the poster secretly removed inconvenient individuals from inside those labels. The selection occurred one level higher: Calabria plus six Sicilians were treated as though they exhausted Southern Italian and central Mediterranean variation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>That restricted frame omits the complete Campanian set and ignores the broader Greco-Roman Southern European comparison supplied by Malta, Crete, Rhodes, the Dodecanese, and Kos. It then turns the mean of the selected fourteen rows into an ancestry boundary. That is comparison-frame cherry-picking: selecting one regional slice, highlighting one component within it, and ignoring the larger distribution that determines whether the purported boundary is real.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The controlled replication also shows that the hidden source construction mattered. The same fourteen Calabrian and Sicilian targets average approximately 7.04% Natufian in the Reddit screenshot but 8.39% under the declared seven-source replication. Twelve of the fourteen rows rise and the other two remain unchanged; none falls. The discrepancy cannot be attributed to different Southern Italian targets because the target names are the same. It reflects the undocumented source coordinates, unequal source panels, settings, or a combination of those factors.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table ajr-number-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table ajr-number-table"><table><thead><tr><th>Comparison frame</th><th>Targets</th><th>Mean Natufian</th><th>Observed range</th></tr></thead><tbody><tr><td>Reddit screenshot: Calabria plus eastern and western Sicily</td><td>14</td><td>7.04%</td><td>4.6%–9.8%</td></tr><tr><td>Controlled replication: the same fourteen targets</td><td>14</td><td>8.39%</td><td>6.2%–12.2%</td></tr><tr><td>Expanded Southern Italy: Campania, Calabria, and Sicily</td><td>40</td><td>7.57%</td><td>2.4%–12.2%</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>Adding Campania does not raise the Southern Italian mean; it lowers it while greatly widening the observed range. That fact matters because it prevents a second bad argument. The methodological failure is not that every omitted Southern Italian group must have a higher average. The failure is treating a selected average as a maximum, suppressing the high and low tails, and pretending that one coefficient can decide common origin.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The distortion is especially relevant because the controlled Sicilian rows include the high end of the Southern Italian distribution. Some remain close to the pooled Ashkenazi result even while the original Southern Italian-only panel gives them an additional WHG category. The extra source does not demonstrate a categorical separation. It creates an avoidable panel asymmetry that can only be resolved by rerunning every target against one identical source file.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A fair design has only two defensible options: include WHG for every target or exclude WHG for every target. The controlled Experiment 1 uses the first option. Every target receives the same seven explicit sources, including Loschbour WHG. Under that fixed panel, pooled Ashkenazi Jews receive 12.8% Natufian, only 0.6 points above the highest Southern Italian individual at 12.2%. The expanded Maltese set reaches 16.4%, the Cretan set reaches 13.4%, and the regional Ashkenazi averages span 11.4%–15.0%.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The fourth problem is the absence of exact reproducible coordinates. Labels such as ANF, CHG, EHG, Iran_N, Natufian, WHG, and Iberomaurusian are not unique Global25 coordinates. They can represent different individuals, population averages, simulated coordinates, or custom composites. Without the exact coordinate strings, complete source file, target definitions, settings, and raw output, another analyst cannot reproduce the model or determine whether the same labels refer to the same underlying samples.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">“ANF” Is Not a Global25 Coordinate</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The screenshots display aliases, not source coordinates. “ANF” is an abbreviation for Anatolian Neolithic farmer-related ancestry. It is not the name of one uniquely defined ancient individual or population average, and it is not a Global25 vector. A usable Global25 source line requires a declared label followed by 25 numerical dimensions.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ajr-math-box">
+<p class="ajr-math-line">Screenshot alias: ANF</p>
+<p class="ajr-math-line">Reproducible source label used here: Turkey_Anatolia_N_Ceramic_Barcin_(n=22)</p>
+<p class="ajr-math-line">Required data after the label: 25 comma-separated Global25 values</p>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>The same problem applies to every broad label in the Reddit output. “CHG” does not disclose whether the hidden source is Kotias, Satsurblia, an average, or another construction. “EHG” does not identify the ancient individuals or averaging procedure. “Natufian” does not reveal which samples were included. “WHG” does not identify Loschbour, Villabruna, an average, or a custom proxy. The visible words are category names chosen for display; they are not a reproducibility package.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-source-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-source-table"><table><thead><tr><th>Reddit display alias</th><th>Explicit source used in the controlled replication</th><th>What the Reddit screenshot fails to disclose</th></tr></thead><tbody><tr><td>ANF</td><td>Turkey_Anatolia_N_Ceramic_Barcin_(n=22)</td><td>The actual sample set, averaging rule, scaling status, and 25-dimensional vector</td></tr><tr><td>CHG</td><td>Georgia_Mesolithic_Trialetian_Kotias_Klde_(CHG)_(n=1)</td><td>Which Caucasus hunter-gatherer sample or average was loaded</td></tr><tr><td>EHG</td><td>Russia_Karelia_Mesolithic_(EHG)_(n=15)</td><td>Which eastern hunter-gatherers were included and how they were averaged</td></tr><tr><td>WHG</td><td>Luxembourg_Mesolithic_Loschbour_(n=1)</td><td>Which western hunter-gatherer proxy was used and why it was supplied only to Southern Italians</td></tr><tr><td>Iran_N</td><td>Iran_N_Ganj_Dareh_(n=7)</td><td>The individuals, average, and exact coordinate vector</td></tr><tr><td>Natufian</td><td>Israel_Epipaleolithic_Natufian_(n=2)</td><td>The sample membership and exact coordinate vector behind the label</td></tr><tr><td>Iberomaurusian</td><td>Morocco_UP_Iberomaurusian_Taforalt_(n=6)</td><td>The Taforalt sample set, average, and exact coordinate vector</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The calculator can display any alias typed before a coordinate line. A user could label one vector “ANF,” another “Anatolia,” or even “Source A,” and the output would repeat that text. The presence of the word “ANF” in a screenshot therefore proves only that the hidden source line was given that name. It does not authenticate the underlying samples or establish that another analyst would obtain the same result.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>A genuinely reproducible submission would publish the complete source box and target box exactly as run: every label, all 25 values, the scaled or unscaled status, the target definitions, the calculator settings, and the full raw output. The controlled experiment below does that. The Reddit post supplied two result images while withholding the numerical inputs necessary to recreate either one.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The fifth problem is the word “significantly.” A difference between two displayed coefficients is not a statistical significance test. The screenshots supplied no confidence intervals, standard errors, resampling, bootstrap distribution, or formal hypothesis test. They established only that one undocumented calculator configuration returned different point estimates.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">A Higher Natufian Average Does Not Disprove Common Origin</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The central inference fails before the remaining experiments are considered. The Reddit argument treats one higher component average as though it were a boundary between unrelated populations. It selects one Natufian comparison, ignores the other six modeled components, suppresses the regional high and low values, and then uses the selected mean to pronounce on “common origin.” A point estimate from a restricted Global25 source panel cannot carry that historical burden.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The correct descriptive comparison is the complete observed distribution: the Southern Italian range, the additional Greco-Roman Southern European and central Mediterranean ranges, the pooled and regional Ashkenazi results, the Italki result, and the behavior of the other six components. Once those quantities are placed side by side, the supposed ancestry boundary disappears.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">The Complete Regional Ranges Are Substantial</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The full result is too large to reproduce as a screenshot and too unevenly sampled to summarize with the calculator’s single “Average” row. Crete contributes 111 targets while Calabria contributes eight and Malta eight, so the overall 7.8% row is dominated by the largest target set. The compact tables below instead report each regional set separately.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table ajr-number-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table ajr-number-table"><table><thead><tr><th>Complete individual target set</th><th>n</th><th>Mean Natufian</th><th>Observed individual range</th><th>Range width</th></tr></thead><tbody><tr><td>Campania</td><td>26</td><td>7.13%</td><td>2.4%–11.0%</td><td>8.6 points</td></tr><tr><td>Calabria</td><td>8</td><td>7.65%</td><td>6.2%–8.8%</td><td>2.6 points</td></tr><tr><td>Eastern Sicily</td><td>3</td><td>9.13%</td><td>6.6%–10.6%</td><td>4.0 points</td></tr><tr><td>Western Sicily</td><td>3</td><td>9.60%</td><td>6.4%–12.2%</td><td>5.8 points</td></tr><tr><td>Southern Italy combined</td><td>40</td><td>7.57%</td><td>2.4%–12.2%</td><td>9.8 points</td></tr><tr><td>Malta</td><td>8</td><td>9.30%</td><td>4.0%–16.4%</td><td>12.4 points</td></tr><tr><td>Crete</td><td>111</td><td>7.24%</td><td>0.0%–13.4%</td><td>13.4 points</td></tr><tr><td>Dodecanese, Rhodes, and Kos</td><td>26</td><td>7.72%</td><td>0.4%–12.0%</td><td>11.6 points</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>These are not trivial fluctuations around one fixed regional value. Campania alone spans 8.6 points. The combined Southern Italian set spans 9.8 points. Malta spans 12.4 points, Crete 13.4 points, and the Dodecanese-Rhodes-Kos set 11.6 points. The substantial Natufian variation is a property of the Greco-Roman Southern European and central Mediterranean comparison space itself.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table ajr-number-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table ajr-number-table"><table><thead><tr><th>Jewish target</th><th>Target type</th><th>Mean or pooled Natufian</th><th>Observed range</th></tr></thead><tbody><tr><td>Pooled Ashkenazi Jews</td><td>One pooled population target, n=1209</td><td>12.8%</td><td>Pooled result</td></tr><tr><td>Ten regional Ashkenazi populations</td><td>Ten population-average targets</td><td>13.24%</td><td>11.4%–15.0%</td></tr><tr><td>Italki Jews</td><td>One pooled population target, n=9</td><td>16.2%</td><td>Pooled result</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The target types must not be confused. The Southern Italian, Maltese, Cretan, and Dodecanese rows are distributions of individual calculator targets. The regional Ashkenazi entries are population averages, while pooled Ashkenazi and Italki are single pooled coordinates. These values therefore describe overlap and range; they are not confidence intervals and are not presented as a formal test of statistical significance.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Ashkenazim and Italkim Fall Within the Greco-Roman Southern European Range</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Pooled Ashkenazi Jews receive 12.8% Natufian. That value falls inside the observed Maltese range of 4.0%–16.4% and the Cretan range of 0.0%–13.4%, and it is only 0.6 points above the highest Southern Italian individual at 12.2%. The ten regional Ashkenazi averages span 11.4%–15.0%, overlapping the high ends of western Sicily, Malta, Crete, Rhodes, the Dodecanese, and Kos.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Italki Jews receive 16.2%, which is not outside the larger distribution: one Maltese individual reaches 16.4%. The Italki result is high relative to most regional means, but “high” is not the same as “categorically separate.” Both the Ashkenazi and Italki results fit within the observed Greco-Roman Southern European and central Mediterranean Natufian envelope.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This does not mean every group has the same mean or that Natufian proves identical ancestry. It means the coefficient lacks the specificity the Reddit argument requires. A value observed across multiple Southern European populations cannot be converted into a Jewish-versus-Southern-Italian origin test merely by comparing selected averages.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Applied Consistently, His Rule Fractures Southern Italy and the Central Mediterranean</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The Reddit argument implicitly uses this rule: a sufficiently different Natufian coefficient demonstrates divergent proportions and refutes “common origin.” Applied consistently, that rule destroys the comparison population before it reaches either Jewish population.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ajr-math-box">
+<p class="ajr-math-line">Southern Italian internal range = 12.2 − 2.4 = 9.8 percentage points</p>
+<p class="ajr-math-line">Italki gap above the Southern Italian high end = 16.2 − 12.2 = 4.0 percentage points</p>
+<p class="ajr-math-line">Southern Italian internal range ÷ Italki gap = 9.8 ÷ 4.0 = 2.45</p>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>The observed Natufian spread inside Southern Italy is 2.45 times the gap from the Southern Italian high end to Italki Jews. If the smaller 4.0-point gap refutes a shared ancestry foundation, then the larger 9.8-point Campanian-Calabrian-Sicilian spread must first be used to declare Southern Italians unrelated to one another. The same rule would split low Campanian results from high western Sicilian results, low Maltese results from high Maltese results, and low Cretan results from high Cretan results.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The reductio becomes even clearer when Campania and Malta are compared. Campania averages 7.13% and Malta 9.30%, but their individual ranges are 2.4%–11.0% and 4.0%–16.4%. A critic can manufacture apparent divergence by highlighting the means, or apparent similarity by highlighting the overlapping individuals. Neither choice by itself reconstructs population history. The full distribution shows why one Natufian coefficient cannot decide “common origin.”</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This arithmetic does not independently prove that Ashkenazim, Italkim, and every Southern Italian group share one identical origin. It proves the narrower point necessary here: the Reddit poster’s Natufian rule is internally inconsistent and cannot function as a disproof. It accepts larger differences inside the comparison region while treating a smaller Jewish-to-regional gap as historically decisive.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">One Minority Component Cannot Erase the Other Six Components</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Even the highest Natufian results leave most of every modeled profile in the other six source columns. Italki Jews are 16.2% Natufian and therefore 83.8% non-Natufian within this panel. The highest Maltese individual is 16.4% Natufian and 83.6% in the other six components. Pooled Ashkenazi Jews are 12.8% Natufian and 87.2% in the other six components.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table ajr-number-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table ajr-number-table"><table><thead><tr><th>Comparison result</th><th>Natufian</th><th>Other six components combined</th><th>Calculation</th></tr></thead><tbody><tr><td>Highest Maltese individual</td><td>16.4%</td><td>83.6%</td><td>100 − 16.4 = 83.6</td></tr><tr><td>Italki Jews</td><td>16.2%</td><td>83.8%</td><td>100 − 16.2 = 83.8</td></tr><tr><td>Highest regional Ashkenazi average</td><td>15.0%</td><td>85.0%</td><td>100 − 15.0 = 85.0</td></tr><tr><td>Highest Cretan individual</td><td>13.4%</td><td>86.6%</td><td>100 − 13.4 = 86.6</td></tr><tr><td>Pooled Ashkenazi Jews</td><td>12.8%</td><td>87.2%</td><td>100 − 12.8 = 87.2</td></tr><tr><td>Highest Southern Italian individual</td><td>12.2%</td><td>87.8%</td><td>100 − 12.2 = 87.8</td></tr><tr><td>Lowest Southern Italian individual</td><td>2.4%</td><td>97.6%</td><td>100 − 2.4 = 97.6</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The difference in one minority coefficient does not erase the multivariate structure represented by the other six columns. The relevant question is whether the complete Global25 geometry continues to place the populations within the same Greco-Roman Southern European and central Mediterranean structure. Experiments 2 through 7 test that question with modern population competition, omission controls, reciprocal modeling, and regional targets.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">The Claimed Northern European Dilution Was Never Calculated</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The Reddit post moves from a descriptive observation to a causal story. It observes that Italki Jews have more Natufian than the Southern Italian average, then asserts that Northern European ancestry lowered Ashkenazi Jews into the Southern Italian range. That second statement does not follow from the first.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Even under the critic’s own simplified premise that 16.2% represents the undiluted Italki-like starting value, a dilution claim requires an explicit source and an explicit admixture fraction. In a simple two-way model, the expected Ashkenazi Natufian coefficient would be:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ajr-math-box">
+<p class="ajr-math-line">N(Ashkenazi) = (1 − m) × N(Italki-like source) + m × N(Northern European source)</p>
+<p class="ajr-math-line">12.8 = (1 − m) × 16.2 + m × N(Northern European source)</p>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>The Reddit screenshots supplied neither the historical Northern European source nor its Natufian coefficient, so the admixture fraction cannot be solved from the posted evidence. The most favorable possible assumption for a dilution argument would be a hypothetical source with 0% Natufian. Under that artificial lower-bound scenario:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ajr-math-box">
+<p class="ajr-math-line">12.8 = (1 − m) × 16.2</p>
+<p class="ajr-math-line">12.8 ÷ 16.2 = 1 − m</p>
+<p class="ajr-math-line">m = 1 − 0.7901 = 0.2099</p>
+<p class="ajr-math-line">Required dilution under a zero-Natufian source = approximately 21.0%</p>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>This is not a historical ancestry estimate and must not be compared directly with coefficients from a different qpAdm or Global25 model. It is a boundary calculation showing what the causal claim would need to specify. If the proposed Northern European source carried any nonzero Natufian-related coefficient below the Ashkenazi result in this same panel, the required proportion would exceed 21.0%. The Reddit post did not identify such a source, estimate the fraction, model Ashkenazi Jews, or test whether the resulting whole-genome fit was better than a Southern Italian and central Mediterranean model.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ajr-note">
+<p>The arithmetic above does not prove that Italki Jews, Ashkenazi Jews, and Southern Italians are identical. It demonstrates that the Reddit inference is invalid: a higher Italki coefficient does not by itself disprove common origin, and the proposed Northern European mechanism was never modeled.</p>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">The Actual Overlap the Post Never Tested</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The population at the center of the Reddit conclusion was missing from both original screenshots. Under the uniform seven-source panel, pooled Ashkenazi Jews receive 12.8% Natufian. That is only 0.6 points above the highest Southern Italian individual, within the Cretan and Maltese ranges, and below the highest Maltese result. The ten regional Ashkenazi population averages span 11.4%–15.0%.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<div class="ajr-math-box">
+<p class="ajr-math-line">Pooled Ashkenazi above the Southern Italian high = 12.8 − 12.2 = 0.6 points</p>
+<p class="ajr-math-line">Highest Maltese above pooled Ashkenazi = 16.4 − 12.8 = 3.6 points</p>
+<p class="ajr-math-line">Highest Maltese above Italki = 16.4 − 16.2 = 0.2 points</p>
+<p class="ajr-math-line">Regional Ashkenazi population-average range = 11.4%–15.0%</p>
+</div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>The relevant result is not equality of every mean. It is the absence of the categorical separation asserted by the Reddit narrative. Ashkenazi and Italki Natufian results occupy the high portion of an observed distribution that already extends through Southern Italy, Malta, Crete, Rhodes, the Dodecanese, and Kos. The post attempted to explain an Ashkenazi coefficient it never displayed by invoking a Northern European population it never modeled.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Difference Is Not Disproof</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Common origin does not require identical present-day coefficients. Sicilians are not identical to Calabrians, eastern Sicilians are not identical to western Sicilians, and Italki Jews are not identical to every modern Southern Italian reference. A shared foundation can coexist with later shifts in one or several components.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The Reddit argument confuses three separate propositions. A numerical difference is not automatically a statistically significant difference. A statistically significant difference, even if demonstrated, would not automatically prove different origins. Different present-day proportions would still not establish the specific claim that Northern European ancestry created the Ashkenazi–Southern Italian resemblance.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>That final claim requires a causal test: model Ashkenazi Jews, include named historical Northern and Eastern European populations, allow Southern Italian, Maltese, and Greek references to compete directly, remove source classes one at a time, and observe whether the Southern Italian and Italki relationship disappears. Experiments 2 through 7 perform those tests. The relationship persists.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What the Seven Prehistoric Components Actually Measure</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The controlled prehistoric replication uses the same seven explicit sources for every target. These are deep ancestry proxies, not literal historical ethnic populations.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-source-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-source-table"><table><thead><tr><th>Component</th><th>Explicit source</th><th>Role in the model</th></tr></thead><tbody><tr><td>ANF</td><td>Turkey Anatolia Neolithic Ceramic Barcin, n=22</td><td>Anatolian Neolithic farmer-related ancestry</td></tr><tr><td>CHG</td><td>Georgia Mesolithic Kotias Klde, n=1</td><td>Caucasus hunter-gatherer-related ancestry</td></tr><tr><td>EHG</td><td>Russia Karelia Mesolithic, n=15</td><td>Eastern hunter-gatherer-related ancestry</td></tr><tr><td>WHG</td><td>Luxembourg Mesolithic Loschbour, n=1</td><td>Western hunter-gatherer-related ancestry</td></tr><tr><td>Iran_N</td><td>Iran Neolithic Ganj Dareh, n=7</td><td>Iranian Neolithic-related ancestry</td></tr><tr><td>Natufian</td><td>Israel Epipaleolithic Natufian, n=2</td><td>Natufian-related prehistoric ancestry</td></tr><tr><td>Iberomaurusian</td><td>Morocco Upper Paleolithic Taforalt, n=6</td><td>North African Iberomaurusian-related ancestry</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>Natufian is not a Judean ancestry meter, EHG is not a medieval Northern European population, and Barcin Anatolian Neolithic is not a Roman-era Italian population. These coefficients describe how targets are approximated within a restricted prehistoric source space. Historical claims require separate tests using historically meaningful modern or ancient population references.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How the Seven Experiments Were Designed</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Experiment 1 keeps deep prehistoric ancestry separate from modern population history. It applies the same seven ancient sources to every target: Barcin Anatolian Neolithic, Kotias Caucasus hunter-gatherer, Karelia eastern hunter-gatherer, Loschbour western hunter-gatherer, Ganj Dareh Iranian Neolithic, Natufian, and Taforalt Iberomaurusian.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Experiments 2 through 7 use modern population averages. Italian Jews, actual Calabrian and Sicilian populations, Maltese, Cretan, Rhodian, Dodecanese, Kos, and Mani Greeks, Northern Italians, Tuscany, and named Northern or Eastern European populations compete at the same historical modeling level. Mixing Natufian directly with modern Sicilians, Italki Jews, Germans, and Poles would double-model the same ancestry directions and make the coefficients historically uninterpretable.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The calculator settings shown in the preserved screenshots were Cycles 0.25X, Add Distance Column No, Print Zeroes No, Fast Mode No, and Aggregate Yes. Because zeroes were not printed, an omitted source means only that the optimizer did not select it in that run. It does not prove zero historical ancestry.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Experiment 1 — Controlled Natufian and Prehistoric Panel</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The first experiment directly reproduces the Natufian claim under a controlled design. Italki Jews, pooled and regional Ashkenazi populations, every Calabrian, eastern Sicilian, and western Sicilian individual used by the Reddit poster, the complete Campanian and Maltese sets, and the complete available Cretan, Rhodian, Dodecanese, and Kos sets were modeled against the identical seven ancient sources.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The expanded individual-and-regional output contains 196 substantive target rows before the calculator’s final Average row. The pooled Ashkenazi comparison comes from the matched pooled run using the same declared seven-source file. A screenshot would be unreadable, so the publication table reports the regional arithmetic mean and observed minimum-to-maximum range. The complete row-level output remains part of the reproducibility package.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table ajr-number-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table ajr-number-table"><table><thead><tr><th>Experiment 1 target set</th><th>n</th><th>Mean or pooled Natufian</th><th>Observed range</th></tr></thead><tbody><tr><td>Reddit’s exact Calabria and Sicily target set, controlled rerun</td><td>14</td><td>8.39%</td><td>6.2%–12.2%</td></tr><tr><td>All Southern Italian individuals, including Campania</td><td>40</td><td>7.57%</td><td>2.4%–12.2%</td></tr><tr><td>Malta</td><td>8</td><td>9.30%</td><td>4.0%–16.4%</td></tr><tr><td>Crete</td><td>111</td><td>7.24%</td><td>0.0%–13.4%</td></tr><tr><td>Dodecanese, Rhodes, and Kos</td><td>26</td><td>7.72%</td><td>0.4%–12.0%</td></tr><tr><td>Pooled Ashkenazi Jews</td><td>1209</td><td>12.8%</td><td>Pooled population result</td></tr><tr><td>Ten regional Ashkenazi population averages</td><td>10 populations</td><td>13.24%</td><td>11.4%–15.0%</td></tr><tr><td>Italki Jews</td><td>9</td><td>16.2%</td><td>Pooled population result</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>Pooled Ashkenazi Jews receive 12.8%, just 0.6 points above the complete Southern Italian high of 12.2% and inside the Maltese and Cretan individual ranges. The regional Ashkenazi averages overlap western Sicily, Malta, Crete, Rhodes, the Dodecanese, and Kos. The original post attempted to explain this Ashkenazi result without including a single Ashkenazi target.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Italki Jews reach 16.2%, a high result but not an out-of-range result for the larger comparison space: the Maltese set reaches 16.4%. The Southern Italian internal range of 9.8 points is 2.45 times the 4.0-point gap from the Southern Italian high to Italki Jews. His logic would therefore fracture Campanians, Calabrians, and Sicilians before it could be used against an Italki relationship.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The result must be read across all components rather than through Natufian alone. The remaining Italki, Ashkenazi, Southern Italian, Maltese, and Greek coefficients are distributed across the same Anatolian Neolithic, CHG, Iranian Neolithic, and hunter-gatherer source space. Highlighting the one component chosen for the argument while ignoring the other six is a single-variable fallacy.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The experiment also shows why EHG cannot simply be renamed Northern European ancestry. The pooled Ashkenazi result is 14.8% EHG, while the Southern Italian individuals span 9.4%–15.4% EHG and central Mediterranean comparison populations also receive substantial EHG coefficients. This prehistoric panel describes deep ancestry geometry; it does not identify a medieval source population or prove that later Northern European ancestry created the Ashkenazi–Southern Italian relationship.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Experiment 2 — Ashkenazi Full Modern Competition</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The second experiment places the pooled Ashkenazi target against Italian Jews, exact Calabrian and Sicilian references, Maltese, multiple Greek populations, Northern Italians, Tuscany, and multiple Northern and Eastern European populations simultaneously.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain"><img src="https://ashkenaziresearch.org/wp-content/uploads/2026/07/Screenshot-2026-07-13-at-07-03-15-Atlantic-Bronze-Age-by-Thierry-kerneur-ExploreYourDNA-Calculator-scaled.png" alt="Ashkenazi DNA: Southern Italy or Northern Europe? Experiment 2 full modern Global25 competition"/><figcaption class="wp-element-caption">Experiment 2 assigns 58.2% of the pooled Ashkenazi model to Italki Jews and 86.0% in total to Italian Jewish, Sicilian, Maltese, and Greek sources.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table"><table><thead><tr><th>Selected source</th><th>Coefficient</th></tr></thead><tbody><tr><td>Italki Jews</td><td>58.2%</td></tr><tr><td>Rhodian Greek</td><td>18.6%</td></tr><tr><td>Belarusian</td><td>9.4%</td></tr><tr><td>Maltese</td><td>5.8%</td></tr><tr><td>Swedish</td><td>4.6%</td></tr><tr><td>Central Sicily</td><td>3.0%</td></tr><tr><td>Lasithi Cretan Greek</td><td>0.4%</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The distance is 0.00948576. Grouped descriptively, 86.0% of the result falls on the Italian Jewish, Sicilian, Maltese, and Greek side, while 14.0% falls on Belarusian and Swedish references. No Northern Italian source receives a displayed coefficient.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This directly answers the proposed Northern European explanation. Named Northern and Eastern Europeans improve the model and capture a secondary displacement, but they do not replace the Southern Italian and central Mediterranean relationship. Italki Jews remain the largest source by a wide margin.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Experiment 3 — The Same Panel Without Northern or Eastern Europe</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Experiment 3 repeats the Ashkenazi model after removing the Northern and Eastern European sources. Everything else remains available, making this a matched omission control for Experiment 2.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain"><img src="https://ashkenaziresearch.org/wp-content/uploads/2026/07/Screenshot-2026-07-13-at-07-31-30-Atlantic-Bronze-Age-by-Thierry-kerneur-ExploreYourDNA-Calculator-scaled.png" alt="Ashkenazi DNA: Southern Italy or Northern Europe? Experiment 3 without Northern or Eastern European sources"/><figcaption class="wp-element-caption">With Northern and Eastern European sources removed, 99.6% of the pooled Ashkenazi model redistributes to Sicilian, Maltese, and Cretan references, with 0.4% Friulian.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table"><table><thead><tr><th>Selected source</th><th>Coefficient</th></tr></thead><tbody><tr><td>Trapani Sicilian</td><td>29.0%</td></tr><tr><td>Maltese</td><td>27.4%</td></tr><tr><td>Lasithi Cretan Greek</td><td>24.4%</td></tr><tr><td>Central Sicily</td><td>12.8%</td></tr><tr><td>Cretan Greek</td><td>6.0%</td></tr><tr><td>Friulian</td><td>0.4%</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The distance rises from 0.00948576 to 0.01293736. Northern and Eastern European references therefore improve the fit, but their removal does not destroy the Southern Italian signal. Instead, nearly the entire model redistributes to Sicilian, Maltese, and Cretan sources. That is the pattern expected from a Southern Italian and central Mediterranean foundation with a later Northern or Eastern European shift.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Experiment 4 — Northern Italian Proxy Test With Southern Italy Omitted</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Experiment 4 removes Calabrian and Sicilian source populations while retaining Italki Jews, Maltese, multiple Greek populations, Northern Italians, Tuscany, and Northern or Eastern Europeans. The preserved output is a direct-distance diagnostic rather than a mixture table.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain"><img src="https://ashkenaziresearch.org/wp-content/uploads/2026/07/Screenshot-2026-07-13-at-07-52-22-Atlantic-Bronze-Age-by-Thierry-kerneur-ExploreYourDNA-Calculator.png" alt="Ashkenazi DNA: Southern Italy or Northern Europe? Experiment 4 Northern Italian proxy distance test"/><figcaption class="wp-element-caption">Even after Calabrian and Sicilian references are omitted, Maltese, Cretan Greeks, Mani Greeks, Italki Jews, and Dodecanese Greeks remain closer to pooled Ashkenazi Jews than Northern Italian or Northern European references.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table"><table><thead><tr><th>Reference</th><th>Direct distance</th></tr></thead><tbody><tr><td>Maltese</td><td>0.01918750</td></tr><tr><td>Lasithi Cretan Greek</td><td>0.02405097</td></tr><tr><td>Mani Greek</td><td>0.02505146</td></tr><tr><td>Cretan Greek</td><td>0.02559268</td></tr><tr><td>Italki Jews</td><td>0.02896650</td></tr><tr><td>Kos Greek</td><td>0.03374284</td></tr><tr><td>Rhodian Greek</td><td>0.03758232</td></tr><tr><td>Tuscany</td><td>0.04672433</td></tr><tr><td>Emilia</td><td>0.05179773</td></tr><tr><td>Liguria</td><td>0.05960311</td></tr><tr><td>German</td><td>0.11855245</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The closest remaining references are still Greco-Roman Southern European and central Mediterranean populations. Tuscany and Northern Italian regions are appreciably farther away, while German, Dutch, English, Scandinavian, Polish, Ukrainian, Swedish, and Russian references are much farther. Northern Italians can act as imperfect substitutes when relevant Southern Italian populations are omitted, but they do not become the best population-level explanation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Experiment 5 — Full Ashkenazi Panel With Italki Jews Omitted</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Experiment 5 removes only Italki Jews from the full modern competition. The purpose is to identify which sources replace the Italian Jewish reference when it is unavailable.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain"><img src="https://ashkenaziresearch.org/wp-content/uploads/2026/07/Screenshot-2026-07-13-at-08-07-03-Atlantic-Bronze-Age-by-Thierry-kerneur-ExploreYourDNA-Calculator.png" alt="Ashkenazi DNA: Southern Italy or Northern Europe? Experiment 5 with Italki Jews omitted"/><figcaption class="wp-element-caption">When Italki Jews are removed, the pooled Ashkenazi model shifts overwhelmingly to Maltese, Sicilian, and Greek sources rather than to Northern Italians or Northern Europeans.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table"><table><thead><tr><th>Selected source</th><th>Coefficient</th></tr></thead><tbody><tr><td>Maltese</td><td>37.4%</td></tr><tr><td>Rhodian Greek</td><td>24.8%</td></tr><tr><td>Central Sicily</td><td>15.4%</td></tr><tr><td>Trapani Sicilian</td><td>10.4%</td></tr><tr><td>Belarusian</td><td>6.4%</td></tr><tr><td>Lasithi Cretan Greek</td><td>5.6%</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The distance is 0.01143262. The selected model is 93.6% Maltese, Sicilian, and Greek and 6.4% Belarusian. No Northern Italian source appears. Removing Italki Jews therefore reveals the population structure that the Italki coefficient had been summarizing: a Greco-Roman Southern European and central Mediterranean affinity, not a hidden Northern Italian or Northern European origin.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Experiment 6 — Reciprocal Italian Jewish Test</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Experiment 6 reverses the target. Italki Jews are modeled against pooled Ashkenazi Jews, Calabrians, Sicilians, Maltese, multiple Greek populations, Northern Italians, Tuscany, and named Northern or Eastern Europeans.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain"><img src="https://ashkenaziresearch.org/wp-content/uploads/2026/07/Screenshot-2026-07-13-at-08-14-47-Atlantic-Bronze-Age-by-Thierry-kerneur-ExploreYourDNA-Calculator-scaled.png" alt="Ashkenazi DNA: Southern Italy or Northern Europe? Experiment 6 reciprocal Italki Jewish model"/><figcaption class="wp-element-caption">The reciprocal Italki Jewish target resolves entirely through Maltese, Rhodian Greek, and Southern Italian sources.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table"><table><thead><tr><th>Selected source</th><th>Coefficient</th></tr></thead><tbody><tr><td>Maltese</td><td>52.6%</td></tr><tr><td>Rhodian Greek</td><td>44.6%</td></tr><tr><td>Eastern Sicily</td><td>2.4%</td></tr><tr><td>Reggio Calabria</td><td>0.4%</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The distance is 0.01732664. The result is 100% Maltese, Rhodian Greek, and Southern Italian. Pooled Ashkenazi Jews, Northern Italians, Tuscany, and Northern or Eastern Europeans receive no displayed coefficient.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This reciprocal result matters because Italki Jews developed within Italy and do not require a later Polish, Russian, Ukrainian, German, or Scandinavian history to occupy this genetic position. Their Southern Italian and central Mediterranean structure exists independently of the later regional shifts found among Ashkenazi populations.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Experiment 7 — Regional Ashkenazi Full Modern Panel</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The final experiment applies the same complete external source panel to ten regional Ashkenazi targets: Austria, Belarus, France, Germany, Latvia, Lithuania, Poland, Romania, Russia, and Ukraine. The source panel is not changed between targets.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain"><img src="https://ashkenaziresearch.org/wp-content/uploads/2026/07/Screenshot-2026-07-13-at-09-29-46-Atlantic-Bronze-Age-by-Thierry-kerneur-ExploreYourDNA-Calculator-scaled.png" alt="Ashkenazi DNA: Southern Italy or Northern Europe? Experiment 7 regional Ashkenazi model showing Italki Jews as the largest source in all ten targets"/><figcaption class="wp-element-caption">Experiment 7 models ten regional Ashkenazi populations with the same modern source panel. Italki Jews are the largest single source in every regional result.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>In the table below, the Italki column is already included within the broader Italki, Sicilian, Maltese, and Greek total. The two columns should therefore not be added together.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false,"className":"ajr-table-scroll ajr-results-table"} -->
+<figure class="wp-block-table ajr-table-scroll ajr-results-table"><table><thead><tr><th>Regional target</th><th>Italki</th><th>Italki, Sicilian, Maltese, and Greek total</th><th>Northern and Eastern European total</th></tr></thead><tbody><tr><td>Austria</td><td>70.2%</td><td>90.6%</td><td>9.4%</td></tr><tr><td>Belarus</td><td>58.0%</td><td>84.8%</td><td>15.2%</td></tr><tr><td>France</td><td>51.2%</td><td>100.0%</td><td>0.0%</td></tr><tr><td>Germany</td><td>41.2%</td><td>100.0%</td><td>0.0%</td></tr><tr><td>Latvia</td><td>60.4%</td><td>90.8%</td><td>9.2%</td></tr><tr><td>Lithuania</td><td>57.6%</td><td>86.0%</td><td>14.0%</td></tr><tr><td>Poland</td><td>64.6%</td><td>86.2%</td><td>13.8%</td></tr><tr><td>Romania</td><td>44.8%</td><td>87.6%</td><td>12.4%</td></tr><tr><td>Russia</td><td>59.0%</td><td>83.8%</td><td>16.2%</td></tr><tr><td>Ukraine</td><td>63.0%</td><td>84.4%</td><td>15.6%</td></tr><tr><td>Calculator average</td><td>57.0%</td><td>89.5%</td><td>10.6%</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>The Average row has distance 0.01186611. It assigns 57.0% to Italki Jews, 32.5% to additional Sicilian, Maltese, and Greek sources, and 10.6% to Belarusian, Russian Smolensk, Swedish, and Ukrainian references. The displayed grouped totals reach 100.1% because the calculator rounds each coefficient to one decimal place.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Italki Jews are the largest single source in all ten regional models, ranging from 41.2% in Germany to 70.2% in Austria. No Northern Italian or Tuscan source receives a displayed coefficient in any regional result. The Northern or Eastern European total ranges from 0.0% in France and Germany to 16.2% in Russia.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The regional variation is important, but it must not be overstated. Several regional averages have small sample sizes, and the coefficients are source-panel-dependent approximations. The consistent feature is that later Northern or Eastern European variation remains secondary while the Italki and Greco-Roman Southern European structure persists in every target.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">The Regional PCA Shows the Direction of the Later Shift</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The modern mixture experiments are reinforced by the regional Global25 PCA presented in the earlier article. French and German Ashkenazi Jews sit nearer the Italian Jewish position, while several eastern Ashkenazi populations shift away toward Northern and Eastern European-related space.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain ajr-pca-image"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain ajr-pca-image"><img src="https://ashkenaziresearch.org/wp-content/uploads/2026/05/Screenshot-2026-05-16-at-05-42-37-Vahaduo-Global-25-Views-Custom-2048x827.png" alt="Regional Global25 PCA showing western Ashkenazi populations closer to Italian Jews and eastern Ashkenazi populations shifted away"/><figcaption class="wp-element-caption">Regional Global25 PCA showing western Ashkenazi populations nearest the Italki Jewish position while eastern Ashkenazi populations shift away in the direction of later Northern and Eastern European-related ancestry. The later ancestry increases divergence from the Italki position; it does not manufacture the original relationship.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>This direction matters. If later Northern or Eastern European ancestry created an artificial resemblance to Italki Jews and Southern Italians, the more shifted eastern Ashkenazi groups should become more similar to the Italki position as that ancestry increases. The observed pattern is the reverse. The later ancestry pulls populations away from the older Italki and central Mediterranean position.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>PCA does not by itself reconstruct every stage of Ashkenazi ethnogenesis, but it supplies an independent directional check on the calculator results. Experiment 7 finds a persistent Italki, Southern Italian, Sicilian, Maltese, and Greek foundation with smaller Northern or Eastern European coefficients, while the PCA shows those later coefficients operating as displacement rather than as the source of the original affinity.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Italki Jews Are the Falsification Test the Reddit Narrative Cannot Absorb</h2>
+<!-- /wp:heading -->
+
+<!-- wp:image {"sizeSlug":"large","linkDestination":"none","align":"center","className":"ajr-image-contain ajr-pca-image"} -->
+<figure class="wp-block-image aligncenter size-large ajr-image-contain ajr-pca-image"><img src="https://ashkenaziresearch.org/wp-content/uploads/2026/05/Screenshot-2026-05-13-at-04-44-59-Edit-Post-A-falsification-test-of-Ashkenazi-modeling-%E2%80%B9-Ashkenazi-Research-%E2%80%94-WordPress.png" alt="Global25 PCA showing Italki Jews near Southern Italian and Dodecanese Greek populations"/><figcaption class="wp-element-caption">Italki Jews occupy Southern Italian and Greek genetic space without requiring a later Polish, Russian, Ukrainian, German, Scandinavian, or Slavic population history to place them there.</figcaption></figure>
+<!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p>Italki Jews are decisive because their Southern Italian and central Mediterranean position exists independently of the later Eastern European history of Ashkenazi populations. They developed within Italy, yet they reproduce the Southern Italian, Sicilian, Maltese, and Greek affinities that repeatedly dominate the Ashkenazi models.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>If Ashkenazi closeness to Southern Italians were only a midpoint manufactured by combining Levantine and Northern European ancestry, a historically rooted Italian Jewish population should not independently occupy the same Greco-Roman Southern European and central Mediterranean space. Experiment 6 instead models Italki Jews entirely through Maltese, Rhodian Greek, eastern Sicilian, and Reggio Calabrian references.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The combined pattern is coherent: Italki Jews reproduce the older Greco-Roman Southern European and central Mediterranean position; western Ashkenazi groups remain nearer that position; eastern Ashkenazi groups shift away as later European ancestry increases; and the full modern competition retains a dominant Italki, Sicilian, Maltese, and Greek structure even when named Northern and Eastern Europeans are allowed to compete directly.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Conclusion — Northern European Ancestry Did Not Create the Signal</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The Reddit response fails at the level of thesis, method, arithmetic, and causal inference. It misstates a preprint that explicitly reports 22.06% Lebanese.HO and 7.97% Russian.DG as though the paper denied all Levantine-related ancestry. It then relies on two incompatible, undocumented screenshots and one highlighted coefficient. It declares statistical significance without uncertainty estimates, explains Ashkenazi Jews without modeling an Ashkenazi target, invokes Northern European ancestry without including a historical Northern European source, and treats a higher Italki Natufian average as though one minority component could disprove a broader ancestry structure.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The source-panel asymmetry makes the original numerical comparison unusable on its own. Italian Jewish targets were modeled with six displayed sources, while Southern Italians were given a seventh WHG source that absorbed nonzero ancestry mass in multiple rows. The same fourteen Calabrian and Sicilian targets average 7.04% Natufian in the Reddit screenshot but 8.39% under the declared seven-source replication; twelve rows rise, two remain unchanged, and none falls. The post compared unequal source spaces as though the measurement had been held constant. It had not.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The comparison frame was also selectively narrowed. The screenshot uses the complete individuals inside its chosen Calabria and Sicily labels, but then treats those fourteen targets as the operative boundary of Southern Italy. It excludes the complete Campanian set and ignores the broader Maltese, Cretan, Rhodian, Dodecanese, and Kos distributions. This is not evidence that particular inconvenient individuals were secretly deleted. It is evidence that one regional slice and one coefficient were promoted into a general origin test while the larger distribution was withheld from the inference.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The complete arithmetic defeats the “common origin” claim. Campanian, Calabrian, and Sicilian individuals span 2.4%–12.2% Natufian, a 9.8-point Southern Italian range. Italki Jews stand at 16.2%, only 4.0 points above the Southern Italian high. The internal Southern Italian spread is therefore 2.45 times the high-Southern-Italian-to-Italki gap. A rule that uses the smaller gap to refute common origin must first use the larger gap to fracture Southern Italy itself.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The larger Greco-Roman Southern European and central Mediterranean comparison makes the categorical claim still less defensible. Malta spans 4.0%–16.4%, Crete 0.0%–13.4%, and the Dodecanese-Rhodes-Kos set 0.4%–12.0%. Pooled Ashkenazi Jews receive 12.8%; the ten regional Ashkenazi averages span 11.4%–15.0%; and Italki Jews receive 16.2%, within the observed Maltese range. The means are not identical, but Ashkenazim and Italkim are not outside the regional distribution.</p>
+
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Applied consistently, the Reddit rule would divide Campanians from Sicilians, low Maltese individuals from high Maltese individuals, and low Cretans from high Cretans. That does not prove that all these populations are identical. It proves that one Natufian coefficient cannot perform the historical work assigned to it. The argument accepts larger intra-regional differences while treating a smaller Jewish-to-regional difference as decisive.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Experiment 2 allows actual Northern and Eastern Europeans to compete directly. They receive 14.0%, while Italian Jewish, Sicilian, Maltese, and Greek sources receive 86.0%, led by 58.2% Italki Jewish. Northern and Eastern European ancestry improves the fit, but it does not replace the Southern European and central Mediterranean foundation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Experiment 3 removes Northern and Eastern Europeans. The fit becomes weaker, but 99.6% of the model moves to Sicilian, Maltese, and Cretan sources rather than disappearing. This is evidence that later European ancestry models a secondary displacement; it is not the cause of the underlying Southern Italian affinity.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Experiment 4 removes Southern Italian references and still finds Maltese, Cretan, Mani, Italki, Kos, and Rhodian populations closer than Northern Italians or Northern Europeans. Experiment 5 removes Italki Jews and produces a 93.6% Maltese, Sicilian, and Greek model. Together, those omission tests show how related Greco-Roman Southern European and central Mediterranean sources substitute for one another while Northern Italians remain weak proxies.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Experiment 6 reverses the target and models Italki Jews as 100% Maltese, Rhodian Greek, eastern Sicilian, and Reggio Calabrian. That reciprocal result reproduces the same Southern European and central Mediterranean structure without selecting pooled Ashkenazi, Northern Italian, Tuscan, or Northern or Eastern European sources.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Experiment 7 supplies the final regional test. Italki Jews are the largest single source in every Ashkenazi region. The Average row is 57.0% Italki, 89.5% Italian Jewish, Sicilian, Maltese, and Greek in total, and 10.6% Northern or Eastern European. No Northern Italian source is selected anywhere in the regional output.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The combined result does not mean Ashkenazi Jews are identical to modern Southern Italians, that every coefficient is a literal ancestry percentage, or that later European admixture did not occur. It means the proposed causal explanation fails its own falsification tests. Northern and Eastern European ancestry accounts for part of the later regional displacement, but the older Italki, Southern Italian, Sicilian, Maltese, and Greek relationship remains dominant whether those European sources are present, absent, or tested region by region.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>All seven experiment input files, exact Global25 coordinates, raw calculator outputs, final screenshots, grouped calculations, methods, validation scripts, and SHA-256 checksums are available in the <a href="https://github.com/StevenParker-collab/Global25-experiments-testing-Ashkenazi-DNA-Southern-Italian-ancestry">GitHub reproducibility repository.</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The reproducibility standard is straightforward: use the declared source panel, preserve the exact target labels, run the same settings, and report the complete output. A competing explanation should be able to reproduce these models and show where the result changes. Conclusions drawn from mismatched panels, undefined sources, or populations that were never modeled do not meet that standard.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
